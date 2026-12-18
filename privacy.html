@@ -8,7 +8,7 @@
 </head>
 <body>
   <h1>Privacy policy</h1>
-  <p class="lede">Last updated December 16, 2026.</p>
+  <p class="lede">Last updated December 18, 2026.</p>
 
   <p>Home OS is a personal dashboard used by one household. It is not offered to the public.
   This page explains what it does with data from the accounts connected to it.</p>
@@ -21,6 +21,10 @@
     <li><strong>Todoist:</strong> task names, due dates, priorities and project names.</li>
     <li><strong>Spotify:</strong> the track currently playing, its artwork and the playback
     device.</li>
+    <li><strong>Oura:</strong> the day's readiness, sleep, activity and stress summaries
+    (scores, sleep time, resting heart rate, heart rate variability, temperature deviation
+    and steps), with the read-only permissions <code>daily</code>, <code>heartrate</code>
+    and <code>stress</code>. Home OS cannot change anything in the Oura account.</li>
   </ul>
 
   <h2>How it is used</h2>
@@ -30,7 +34,7 @@
 
   <h2>Where it is kept</h2>
   <p>Home OS runs on the owner's own computer. Sign-in tokens and settings are stored there
-  in files readable only by the owner's account. Calendar, task and music data is held
+  in files readable only by the owner's account. Calendar, task, music and Oura data is held
   briefly in memory to refresh the screen and is not sent to any other server. There are no
   analytics or tracking.</p>
 
@@ -42,12 +46,13 @@
   <h2>Removing access</h2>
   <p>Access can be removed at any time from Home OS's settings, or from
   <a href="https://myaccount.google.com/permissions">your Google Account permissions</a>.
-  Disconnecting deletes the stored token.</p>
+  Disconnecting deletes the stored token. Oura access can also be removed from the Oura
+  account's connected applications.</p>
 
   <h2>Contact</h2>
   <p>Questions can be raised on this site's
   <a href="https://github.com/ymyook/home-os-site/issues">GitHub page</a>.</p>
 
-  <footer><a href="./">Home OS</a></footer>
+  <footer><a href="./">Home OS</a> · <a href="terms.html">Terms of use</a></footer>
 </body>
 </html>
